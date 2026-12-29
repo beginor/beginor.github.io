@@ -1,2 +1,4 @@
 allowBuilds:
   '@parcel/watcher': true
+overrides:
+  postcss-selector-parser: '>=6.1.6'
