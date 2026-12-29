@@ -1,6 +1,6 @@
 ---
 layout: post2
-title: 一加 15 免解锁临时 Root 与 ColorOS 17 精简记录
+title: 一加 15 不解锁临时 Root 与 ColorOS 17 精简记录
 description: 不解锁 Bootloader、不写 /system，利用 Linux 内核漏洞拿到临时 root，把一加 15 的 479 个系统包精简到 348 个。
 keywords: oneplus 15, root, coloros, debloat, kernel exploit, kernelsu
 tags: [参考, Android]
@@ -28,9 +28,8 @@ typora-copy-images-to: ../assets/post-images
 | 分区 | `/system`、`/product`、`/vendor` 均未写入，dm-verity / AVB 完好 |
 | Bootloader | 保持锁定，`verifiedbootstate=green` |
 
-> 348 + 131 = 479 这个口径是在升级到 `PLK110_17.0.2.301` 之后实测的；早期记录的「434 → 337」是升级前不同时间点采的旧数字，包数量本身也变了，这里就不沿用了。
 
-整个过程通过 adb 配合 pi 完成，操作记录整理在 `oneplus15-debloat` 目录下， 顺便记下这篇博客。
+整个过程通过 adb 配合 pi 完成，顺便记下这篇博客。
 
 ## 为什么用临时 root
 
@@ -40,7 +39,7 @@ typora-copy-images-to: ../assets/post-images
 
 ## 选择内核漏洞
 
-2026 年有一批让安卓手机免解锁 root 的内核漏洞利用，一开始看了两个：
+2026 年有一批让安卓手机不解锁 root 的内核漏洞利用，一开始看了两个：
 
 | 候选 | 结论 |
 |---|---|
